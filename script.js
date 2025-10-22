@@ -61,3 +61,13 @@ for (let i = 0; i < posts.length; i++) {
 }
 
 postsEl.innerHTML = postsHTML
+
+const postImgEl = document.querySelectorAll(".post-img")
+const likesEl = document.querySelectorAll(".likes-no")
+
+postImgEl.forEach((el,idx) => {
+    el.addEventListener("dblclick", () => {
+        posts[idx].likes += 1
+        likesEl[idx].textContent = `${posts[idx].likes} likes`
+    })
+})
