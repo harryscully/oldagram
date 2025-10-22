@@ -1,11 +1,13 @@
 html, body {
     margin: 0;
+    font-family: 'Source Sans 3', sans-serif;
+    background-color: #eee;
 }
 
 .container {
     margin: 0 auto;
     width: 375px;
-    border: 1px dotted red;
+    background-color: #fff;
 }
 
 header {
@@ -25,7 +27,62 @@ header {
     height: 48px;
 }
 
-#user-avatar {
+.round {
     height: 34px; 
     border-radius: 50%;
+}
+
+.post-header {
+    box-sizing: border-box;
+    height: 55px;
+    display: flex;
+    justify-content: start;
+    gap: 7px;
+    align-items: center;
+
+    padding: 10px;
+}
+
+.name,
+.location,
+.likes-no,
+.caption {
+    margin: 0;
+}
+
+.name,
+.likes-no,
+.caption {
+    font-size: 13px;
+}
+
+.name,
+.likes-no,
+.username {
+    font-weight: 700;
+}
+
+.location {
+    font-size: 12px;
+}
+
+.post-img {
+    width: 100%;
+}
+
+.post-details {
+    box-sizing: border-box;
+    padding: 10px;
+}
+
+.icons-container {
+    margin: 10px 0;
+    height: 25px;
+    display: flex;
+    gap: 20px
+}
+
+.likes-no,
+.caption {
+    margin-bottom: 5px;
 }
